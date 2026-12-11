@@ -1,0 +1,6 @@
+{
+  "name": "SAI SRI FANCY",
+  "description": "Luxury Indian retail destination for stationery, ladies' fancy items, marriage coconut designs, wedding return gifts, and Vinayaka Chavithi Utti collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
